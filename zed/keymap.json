@@ -22,17 +22,18 @@
 
 [
   {
-    "context": "Terminal",
+    "context": "",
     "bindings": {
       "ctrl-[": "terminal_panel::Toggle",
+      "ª": "terminal_panel::Toggle",
       "ctrl-alt-.": "vim::ResizePaneUp",
       "ctrl-alt-,": "vim::ResizePaneDown",
     },
   },
+
   {
     "context": "Editor",
     "bindings": {
-      "ctrl-[": "terminal_panel::Toggle",
       "ctrl-shift-down": "editor::DuplicateLineDown",
       "ctrl-shift-up": "editor::AddSelectionAbove",
       "alt-w": "editor::WrapWithAbbreviation",
@@ -45,6 +46,16 @@
       "ctrl-y": "editor::MoveLeft",
       "ctrl-shift-w": "pane::CloseAllItems",
       "ctrl-shift-enter": "editor::NewlineAbove",
+      "alt-right": "editor::MoveToEndOfLine",
+      "alt-left": "editor::MoveToBeginningOfLine",
+      "ctrl-;": "editor::ToggleComments",
+    },
+  },
+  {
+    "context": "Editor && showing_completions",
+    "bindings": {
+      "ctrl-i": "editor::ContextMenuPrevious",
+      "ctrl-u": "editor::ContextMenuNext",
     },
   },
   {
